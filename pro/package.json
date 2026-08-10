@@ -24,13 +24,13 @@
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.1.0",
-    "@upstash/redis": "^1.38.0",
-    "ai": "^6.0.182",
-    "jose": "^6.2.3",
-    "lucide-react": "^1.14.0",
-    "next": "16.2.6",
-    "react": "^19.2.6",
-    "react-dom": "^19.2.6",
+    "@upstash/redis": "^1.38.2",
+    "ai": "^7.0.56",
+    "jose": "^6.2.8",
+    "lucide-react": "^1.29.0",
+    "next": "16.3.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
     "zod": "^4.4.3"
   },
   "overrides": {
@@ -39,14 +39,14 @@
     }
   },
   "devDependencies": {
-    "@playwright/test": "^1.60.0",
-    "@types/node": "^24.12.3",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "eslint": "^9.39.2",
-    "eslint-config-next": "16.2.6",
-    "tsx": "^4.22.0",
-    "typescript": "^6.0.3",
-    "vitest": "^4.1.6"
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.1.2",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "eslint": "^10.8.0",
+    "eslint-config-next": "16.3.0",
+    "tsx": "^4.23.10",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
   }
 }
